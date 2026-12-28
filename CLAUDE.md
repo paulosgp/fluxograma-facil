@@ -61,6 +61,7 @@ O público tem dificuldade com computador. Por isso:
 ## Arquivos
 
 ```
+icone.svg         o ícone do sistema: só o desenho, sem quadro (escolha do Paulo, 28/12/2026)
 index.html        casca da tela (barra, paleta, folha, painel, tela inicial, diálogo)
 estilo.css        tela e impressão
 js/paleta.js      constantes: cores (por NOME), tipos, tamanhos, folha A4, limites
